@@ -1,0 +1,14 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment (sesuaikan dengan nama folder venv kamu)
+live_prediction_runway/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables & OS files
+.env
+.DS_Store
